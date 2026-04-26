@@ -45,8 +45,3 @@ Vérification du mode dm-verity (enforcing), qui protège l'intégrité du syst�
 ## Conclusion
 
 La tentative de rooting a partiellement réussi au niveau des privilèges shell, mais a échoué en raison du bootloader verrouillé de l'émulateur, qui empêche les modifications système. Cela illustre l'importance du déverrouillage du bootloader pour un rooting complet. Utilisez les privilèges root avec prudence.
-
-## Références
-
-- Documentation officielle d'Android
-- Guides de rooting spécifiques au modèle d'appareil
